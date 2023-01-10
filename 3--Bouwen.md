@@ -30,7 +30,11 @@ Simpel uitgelegd: Als de display van `filterOnderzoek` gelijk is aan `none` dan 
 Stap 3: Ik moest er natuurlijk wel voor zorgen dat de display van `filterOnderzoek` naar `grid` zou veranderen en daarvoor heb ik een nieuwe function gemaakt (ik had eerst nog geprobeerd om het in dezelfde function te zetten als de if/else statement, maar mijn code werkte toen niet, oops.) die ik `showFilterOnderzoeken` heb genoemd. Daarin heb ik met `style.display` de display veranderd naar `grid`.
 
 Dit word allemaal getriggered als je op de button klikt. Hiervoor heb ik een event listener toegevoegd voor de button. 
-En omdat er een if/else statement is, verdwijnen de `mainContent` en `moreContent`. 
+En omdat er een if/else statement is, verdwijnen de `mainContent` en `moreContent` wanneer de display veranderd naar `grid`.
+
+Stap 4: Ik heb dit eigenlijk gedaan voor elke categorie, dus het herhaalt zich steeds. Maar ik kwam erachter dat als je van de ene categorie naar de ander gaat je de oude er nog bij ziet. Dus moest ik bij elke categorie ook nog even in de function erbij zetten dat de display van de andere categorieën naar `none` gaan. 
+
+
 
 
 

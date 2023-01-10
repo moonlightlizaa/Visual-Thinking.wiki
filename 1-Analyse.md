@@ -10,7 +10,7 @@ Tutorial [if you only know one thing about JavaScript, this is what I would reco
 <br>
 [MDN addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
 
-Ze waren voor mij heel handig om erbij te hebben. 
+Ze waren voor mij heel handig om erbij te hebben en ook had ik wat meer kunnen leren met de UI Events opdracht, dus ik heb er wel vertrouwen in.
 
 In sprint 2 heb ik eigenlijk al een interactie gemaakt voor mijn webpagina van Visual Thinking. Ik had een "Laad meer" en "Laad minder" knop gemaakt die ervoor zorgt dat een deel van de content kan verschijnen maar ook weer kan verdwijnen. Ik zou hiervoor ook even een korte uitleg geven in de bouw fase. 
 

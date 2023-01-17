@@ -16,7 +16,6 @@ In mijn wireflow begint het met mijn startscherm, dat is in dit geval de pagina 
 Ik heb ook een versie gemaakt voor tablet (en mobile) omdat het op deze versie van de website een extra stap vereist.
 
 ![Ui Events-5](https://user-images.githubusercontent.com/106411511/212872234-acb9ce19-437d-4443-9a75-eeb01146ff47.jpg)
-
-
+![Ui Events-5 2](https://user-images.githubusercontent.com/106411511/212873451-1fa5ad16-16a3-4334-8cf1-cda13fbb1350.jpg)
 
 Dit is de wireflow voor tablet (en ook mobile) hier zie je de extra stap van het openen van het filter dropdown menu. Maar verder werkt alles hetzelfde. 
